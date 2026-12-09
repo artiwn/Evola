@@ -1,0 +1,22 @@
+{
+  "changed_files": [
+    "assets/js/modules/common-features.js",
+    "assets/js/modules/login.js",
+    "assets/js/modules/common-tools.js",
+    "assets/js/modules/map.js",
+    "assets/js/modules/technology-api.js",
+    "assets/js/modules/technology-architecture.js",
+    "assets/js/modules/platform.js",
+    "assets/js/modules/technology-integrations.js",
+    "assets/js/modules/home.js",
+    "assets/js/modules/common-content.js",
+    "assets/js/i18n.js",
+    "components/layout.js"
+  ],
+  "html_count": 64,
+  "css_count": 11,
+  "js_checked": 88,
+  "static_references_checked": 1477,
+  "errors": [],
+  "html_css_unchanged": true
+}

@@ -1,0 +1,29 @@
+{
+  "method": "Chromium isolated inline harness; actual local HTTP and file navigation blocked by environment. URL base and storage mocked, real page scripts and DOM tested.",
+  "results": [
+    {
+      "lang": "en",
+      "loaded": 64,
+      "links_checked": 2402,
+      "errors": []
+    },
+    {
+      "lang": "hy",
+      "loaded": 64,
+      "links_checked": 2402,
+      "errors": []
+    },
+    {
+      "lang": "ru",
+      "loaded": 64,
+      "links_checked": 2402,
+      "errors": []
+    },
+    {
+      "lang": "ka",
+      "loaded": 64,
+      "links_checked": 2402,
+      "errors": []
+    }
+  ]
+}

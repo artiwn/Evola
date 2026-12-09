@@ -1,0 +1,214 @@
+[
+  {
+    "lang": "en",
+    "init_count": 0,
+    "checks": 0,
+    "overflows": [],
+    "failures": [],
+    "errors": [],
+    "queries": [
+      [
+        "index.html",
+        "billing",
+        "feature-billing.html",
+        18,
+        [
+          "feature-billing.html?lang=en",
+          "help-operator-billing.html?lang=en",
+          "feature-fleets.html?lang=en"
+        ]
+      ],
+      [
+        "index.html",
+        "pricing",
+        "pricing.html",
+        8,
+        [
+          "pricing.html?lang=en",
+          "index.html?lang=en",
+          "feature-tariffs.html?lang=en"
+        ]
+      ],
+      [
+        "index.html",
+        "OCPP",
+        "article-ocpp.html",
+        16,
+        [
+          "article-ocpp.html?lang=en",
+          "blog.html?lang=en",
+          "glossary.html?lang=en"
+        ]
+      ],
+      [
+        "index.html",
+        "privacy policy",
+        "privacy.html",
+        2,
+        [
+          "privacy.html?lang=en",
+          "cookies.html?lang=en"
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "ru",
+    "init_count": 0,
+    "checks": 0,
+    "overflows": [],
+    "failures": [],
+    "errors": [],
+    "queries": [
+      [
+        "index.html",
+        "биллинг",
+        "feature-billing.html",
+        14,
+        [
+          "feature-billing.html?lang=ru",
+          "help-operator-billing.html?lang=ru",
+          "features.html?lang=ru"
+        ]
+      ],
+      [
+        "index.html",
+        "тарифы",
+        "pricing.html",
+        7,
+        [
+          "pricing.html?lang=ru",
+          "feature-tariffs.html?lang=ru",
+          "features.html?lang=ru"
+        ]
+      ],
+      [
+        "index.html",
+        "OCPP",
+        "article-ocpp.html",
+        16,
+        [
+          "article-ocpp.html?lang=ru",
+          "technology-architecture.html?lang=ru",
+          "blog.html?lang=ru"
+        ]
+      ],
+      [
+        "index.html",
+        "политика конфиденциальности",
+        "privacy.html",
+        2,
+        [
+          "privacy.html?lang=ru",
+          "cookies.html?lang=ru"
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "hy",
+    "init_count": 0,
+    "checks": 0,
+    "overflows": [],
+    "failures": [],
+    "errors": [],
+    "queries": [
+      [
+        "index.html",
+        "բիլինգ",
+        "feature-billing.html",
+        8,
+        [
+          "feature-fiscalization.html?lang=hy",
+          "feature-sessions.html?lang=hy",
+          "feature-fleets.html?lang=hy"
+        ]
+      ],
+      [
+        "index.html",
+        "սակագներ",
+        "pricing.html",
+        8,
+        [
+          "pricing.html?lang=hy",
+          "feature-tariffs.html?lang=hy",
+          "index.html?lang=hy"
+        ]
+      ],
+      [
+        "index.html",
+        "OCPP",
+        "article-ocpp.html",
+        16,
+        [
+          "article-ocpp.html?lang=hy",
+          "blog.html?lang=hy",
+          "technology-integrations.html?lang=hy"
+        ]
+      ],
+      [
+        "index.html",
+        "գաղտնիության քաղաքականություն",
+        "privacy.html",
+        2,
+        [
+          "privacy.html?lang=hy",
+          "cookies.html?lang=hy"
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "ka",
+    "init_count": 0,
+    "checks": 0,
+    "overflows": [],
+    "failures": [],
+    "errors": [],
+    "queries": [
+      [
+        "index.html",
+        "ბილინგი",
+        "feature-billing.html",
+        15,
+        [
+          "feature-billing.html?lang=ka",
+          "help-operator-billing.html?lang=ka",
+          "feature-reports.html?lang=ka"
+        ]
+      ],
+      [
+        "index.html",
+        "ტარიფები",
+        "pricing.html",
+        7,
+        [
+          "pricing.html?lang=ka",
+          "feature-tariffs.html?lang=ka",
+          "index.html?lang=ka"
+        ]
+      ],
+      [
+        "index.html",
+        "OCPP",
+        "article-ocpp.html",
+        16,
+        [
+          "article-ocpp.html?lang=ka",
+          "blog.html?lang=ka",
+          "glossary.html?lang=ka"
+        ]
+      ],
+      [
+        "index.html",
+        "კონფიდენციალურობის პოლიტიკა",
+        "privacy.html",
+        2,
+        [
+          "privacy.html?lang=ka",
+          "cookies.html?lang=ka"
+        ]
+      ]
+    ]
+  }
+]

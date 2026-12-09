@@ -1,0 +1,1794 @@
+[
+  {
+    "language": "hy",
+    "page": "404.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "about.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "article-market.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "article-network.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "article-ocpp.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "article-session.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "blog.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "careers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "cases.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "contact.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "cookies.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-access.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-fiscalization.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-reports.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-sessions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-stations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "feature-tariffs.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "features.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "glossary.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help-driver-charge.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help-driver-receipt.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help-operator-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help-operator-onboarding.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "help.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "index.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "login.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "map.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "mission.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "partnership.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "platform.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "press-kit.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "pricing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "privacy.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "public-offer.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "resources.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sales.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sample-1.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sample-2.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sample-3.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sample-4.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sample-5.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "sample-6.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "schedule-demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "solution-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "solution-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "solution-hardware-partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "solution-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "solution-sites.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "solutions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "support.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "team.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "technology-api.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "technology-architecture.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "technology-hardware.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "technology-integrations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "technology-security.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "technology.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "hy",
+    "page": "terms.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "404.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "about.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "article-market.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "article-network.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "article-ocpp.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "article-session.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "blog.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "careers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "cases.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "contact.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "cookies.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-access.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-fiscalization.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-reports.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-sessions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-stations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "feature-tariffs.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "features.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "glossary.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help-driver-charge.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help-driver-receipt.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help-operator-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help-operator-onboarding.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "help.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "index.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "login.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "map.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "mission.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "partnership.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "platform.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "press-kit.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "pricing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "privacy.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "public-offer.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "resources.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sales.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sample-1.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sample-2.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sample-3.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sample-4.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sample-5.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "sample-6.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "schedule-demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "solution-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "solution-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "solution-hardware-partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "solution-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "solution-sites.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "solutions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "support.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "team.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "technology-api.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "technology-architecture.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "technology-hardware.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "technology-integrations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "technology-security.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "technology.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ru",
+    "page": "terms.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "404.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "about.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "article-market.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "article-network.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "article-ocpp.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "article-session.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "blog.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "careers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "cases.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "contact.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "cookies.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-access.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-fiscalization.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-reports.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-sessions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-stations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "feature-tariffs.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "features.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "glossary.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help-driver-charge.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help-driver-receipt.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help-operator-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help-operator-onboarding.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "help.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "index.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "login.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "map.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "mission.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "partnership.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "platform.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "press-kit.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "pricing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "privacy.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "public-offer.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "resources.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sales.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sample-1.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sample-2.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sample-3.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sample-4.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sample-5.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "sample-6.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "schedule-demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "solution-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "solution-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "solution-hardware-partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "solution-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "solution-sites.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "solutions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "support.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "team.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "technology-api.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "technology-architecture.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "technology-hardware.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "technology-integrations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "technology-security.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "technology.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "page": "terms.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "404.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "about.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "article-market.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "article-network.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "article-ocpp.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "article-session.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "blog.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "careers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "cases.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "contact.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "cookies.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-access.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-fiscalization.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-reports.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-sessions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-stations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "feature-tariffs.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "features.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "glossary.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help-driver-charge.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help-driver-receipt.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help-operator-billing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help-operator-onboarding.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "help.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "index.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "login.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "map.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "mission.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "partnership.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "platform.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "press-kit.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "pricing.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "privacy.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "public-offer.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "resources.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sales.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sample-1.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sample-2.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sample-3.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sample-4.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sample-5.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "sample-6.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "schedule-demo.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "solution-drivers.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "solution-fleets.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "solution-hardware-partners.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "solution-operators.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "solution-sites.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "solutions.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "support.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "team.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "technology-api.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "technology-architecture.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "technology-hardware.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "technology-integrations.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "technology-security.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "technology.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "language": "ka",
+    "page": "terms.html",
+    "checks": 16,
+    "ok": true,
+    "errors": []
+  }
+]

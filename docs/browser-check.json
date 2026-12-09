@@ -1,0 +1,29 @@
+{
+  "method": "Chromium isolated inline harness; actual local HTTP and file navigation blocked by environment. URL base and storage mocked, real page scripts and DOM tested. Theme toggle dark-light-dark and actual computed body background checked on every page/language; mocked storage verified.",
+  "results": [
+    {
+      "lang": "en",
+      "loaded": 59,
+      "links_checked": 1989,
+      "errors": []
+    },
+    {
+      "lang": "hy",
+      "loaded": 59,
+      "links_checked": 1989,
+      "errors": []
+    },
+    {
+      "lang": "ru",
+      "loaded": 59,
+      "links_checked": 1989,
+      "errors": []
+    },
+    {
+      "lang": "ka",
+      "loaded": 59,
+      "links_checked": 1989,
+      "errors": []
+    }
+  ]
+}

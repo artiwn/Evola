@@ -1,0 +1,5 @@
+{
+  "passed": 24,
+  "errors": [],
+  "method": "isolated Chromium, inlined assets, mock localStorage; existing HTML and CSS byte-identical"
+}

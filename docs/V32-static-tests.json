@@ -1,0 +1,28 @@
+{
+  "pages": 64,
+  "locale_metadata": 256,
+  "body_identical": 64,
+  "css_unchanged": 11,
+  "existing_runtime_js_unchanged": 25,
+  "js_syntax_checked": 94,
+  "local_refs_checked": 1546,
+  "broken_refs": [],
+  "heading_jumps": [
+    "login.html",
+    "map.html",
+    "sample-1.html",
+    "sample-2.html",
+    "sample-3.html",
+    "sample-4.html",
+    "sample-5.html",
+    "sample-6.html"
+  ],
+  "production_candidates_per_language": 38,
+  "production_export_records": 256,
+  "sitemap_urls_tested": 152,
+  "robots_policy": "test noindex,nofollow; disallow all",
+  "social_image": [
+    1200,
+    630
+  ]
+}
