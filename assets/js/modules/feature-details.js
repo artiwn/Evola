@@ -1,0 +1,1 @@
+document.querySelectorAll(".feature-tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".feature-tab").forEach(t=>t.setAttribute("aria-pressed",String(t===b)));document.querySelectorAll(".feature-panel").forEach(p=>p.hidden=p.dataset.panel!==b.dataset.screen)}));
